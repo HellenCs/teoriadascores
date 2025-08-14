@@ -1,0 +1,127 @@
+body {
+    background-color: #d87f81;
+    padding: 50px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#h1 {
+color: #eab595;
+text-align: center;
+font-size: 50px;
+background-color:#ae6378;
+}
+
+.container{
+    align-items: center;
+}
+
+.p {
+font-size: larger;
+text-align: center;
+max-width: 100ch;
+margin-left: 150px;
+
+}
+
+#agende {
+font-size: x-large;
+text-align: center;
+margin-top: 50px;
+
+}
+
+#botao {
+   font-size: 30px;
+   color: #eab595;
+   background-color:#ae6378;
+   border-radius: 10px;
+   border-color: #ae6378 ;
+  margin-left: 600px;
+  margin-top: 30px;
+}
+
+#rodape {
+background-color: #eab595;
+font-size: larger;
+}
+
+.negrito {
+    font-weight: bold;
+    text-align: center;
+}
+
+#beneficios{
+    background-color: #eab595;
+    padding: 50px;
+    margin-top: 80px;
+    display: flex;
+    align-items: center;
+    gap: 0px;
+}
+
+#esquerdo{
+    flex:1;
+    margin-left: 100px;
+}
+
+.h2{
+    color:#ae6378;
+    font-size: xx-large;
+    margin-bottom: 50px;
+}
+
+.p3{
+    font-size: x-large;
+    max-width: 30ch;
+    flex: 1;
+    line-height: 1.5;
+}
+
+ul {
+    font-size: x-large;
+    line-height: 1.8;
+    padding-left: 20px;
+}
+
+#img1{
+    margin-right: 100px;
+}
+
+#imagens{
+    margin-top: 100px;
+    display: flex;
+    gap: 70px;
+    margin-left: 100px;
+}
+
+
+#hh2{
+    color:#eab595;
+    font-size: xx-large;
+    text-align: center;
+    margin-bottom: 80px;
+    margin-top: 80px;
+    background-color:#ae6378;
+}
+
+#atendimento{
+    background-color: #eab595;
+    padding: 50px;
+    margin-top: 80px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    
+}
+
+#direito {
+    flex: 1;
+    margin-left: 200px;
+}
+
+
+#img3{
+    margin-left: 100px;
+}
+
+
